@@ -19,9 +19,9 @@ I build AI systems and developer tools. My projects explore autonomous agents, c
 
 | Commits | Pull requests | Stars | Public repos | Followers |
 | :---: | :---: | :---: | :---: | :---: |
-| **16** | **1** | **0** | **21** | **0** |
+| **19** | **1** | **0** | **21** | **0** |
 
-<sub>Commits and pull requests cover 365 days. Updated Dec 31, 18:49 PST.</sub>
+<sub>Commits and pull requests cover 365 days. Updated Dec 31, 18:52 PST.</sub>
 
 </details>
 
@@ -93,7 +93,7 @@ Primary language by public, non-fork repository
 <details open>
 <summary><strong>Activity</strong></summary>
 
-**21 contributions** over the last 365 days · through 2026-12-31
+**25 contributions** over the last 365 days · through 2026-12-31
 
 [![Contribution calendar](./studio/calendar.svg)](https://github.com/ismonov?tab=overview)
 
