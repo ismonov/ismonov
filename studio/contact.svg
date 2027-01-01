@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="104" viewBox="0 0 960 104" role="img">
+<title>Say hello on GitHub @ismonov</title>
+<style>
+@keyframes slide{from{transform:translate(0,0)}to{transform:translate(var(--x),var(--y))}}
+@keyframes glint{0%,100%{opacity:.28}50%{opacity:1}}
+@keyframes blink{0%,42%,46%,89%,93%,100%{opacity:1}43%,45%,90%,92%{opacity:0}}
+@keyframes thump{0%,100%{transform:translateY(0)}50%{transform:translateY(-1px)}}
+@keyframes wag{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(18deg)}}
+@keyframes tick{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes vapor{0%{transform:translate(0,0);opacity:0}25%{opacity:.8}65%{opacity:.5}100%{transform:translate(4px,-12px);opacity:0}}
+@keyframes distant{0%,77%,88%,100%{opacity:.04}82%{opacity:.64}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="960" height="104" fill="#10181f" /><rect x="30" y="0" width="900" height="1" fill="#2c3e48" /><path fill="#72ebbe" transform="translate(34 39) scale(3)" d="M0 0h1v1h-1ZM1 1h1v1h-1ZM2 2h1v1h-1ZM3 3h1v1h-1ZM2 4h1v1h-1ZM1 5h1v1h-1ZM0 6h1v1h-1ZM13 0h1v1h-1ZM14 0h1v1h-1ZM15 0h1v1h-1ZM16 0h1v1h-1ZM12 1h1v1h-1ZM12 2h1v1h-1ZM13 3h1v1h-1ZM14 3h1v1h-1ZM15 3h1v1h-1ZM16 4h1v1h-1ZM16 5h1v1h-1ZM12 6h1v1h-1ZM13 6h1v1h-1ZM14 6h1v1h-1ZM15 6h1v1h-1ZM19 0h1v1h-1ZM20 0h1v1h-1ZM21 0h1v1h-1ZM18 1h1v1h-1ZM22 1h1v1h-1ZM18 2h1v1h-1ZM22 2h1v1h-1ZM18 3h1v1h-1ZM19 3h1v1h-1ZM20 3h1v1h-1ZM21 3h1v1h-1ZM22 3h1v1h-1ZM18 4h1v1h-1ZM22 4h1v1h-1ZM18 5h1v1h-1ZM22 5h1v1h-1ZM18 6h1v1h-1ZM22 6h1v1h-1ZM24 0h1v1h-1ZM28 0h1v1h-1ZM24 1h1v1h-1ZM28 1h1v1h-1ZM25 2h1v1h-1ZM27 2h1v1h-1ZM26 3h1v1h-1ZM26 4h1v1h-1ZM26 5h1v1h-1ZM26 6h1v1h-1ZM36 0h1v1h-1ZM40 0h1v1h-1ZM36 1h1v1h-1ZM40 1h1v1h-1ZM36 2h1v1h-1ZM40 2h1v1h-1ZM36 3h1v1h-1ZM37 3h1v1h-1ZM38 3h1v1h-1ZM39 3h1v1h-1ZM40 3h1v1h-1ZM36 4h1v1h-1ZM40 4h1v1h-1ZM36 5h1v1h-1ZM40 5h1v1h-1ZM36 6h1v1h-1ZM40 6h1v1h-1ZM42 0h1v1h-1ZM43 0h1v1h-1ZM44 0h1v1h-1ZM45 0h1v1h-1ZM46 0h1v1h-1ZM42 1h1v1h-1ZM42 2h1v1h-1ZM42 3h1v1h-1ZM43 3h1v1h-1ZM44 3h1v1h-1ZM45 3h1v1h-1ZM42 4h1v1h-1ZM42 5h1v1h-1ZM42 6h1v1h-1ZM43 6h1v1h-1ZM44 6h1v1h-1ZM45 6h1v1h-1ZM46 6h1v1h-1ZM48 0h1v1h-1ZM48 1h1v1h-1ZM48 2h1v1h-1ZM48 3h1v1h-1ZM48 4h1v1h-1ZM48 5h1v1h-1ZM48 6h1v1h-1ZM49 6h1v1h-1ZM50 6h1v1h-1ZM51 6h1v1h-1ZM52 6h1v1h-1ZM54 0h1v1h-1ZM54 1h1v1h-1ZM54 2h1v1h-1ZM54 3h1v1h-1ZM54 4h1v1h-1ZM54 5h1v1h-1ZM54 6h1v1h-1ZM55 6h1v1h-1ZM56 6h1v1h-1ZM57 6h1v1h-1ZM58 6h1v1h-1ZM61 0h1v1h-1ZM62 0h1v1h-1ZM63 0h1v1h-1ZM60 1h1v1h-1ZM64 1h1v1h-1ZM60 2h1v1h-1ZM64 2h1v1h-1ZM60 3h1v1h-1ZM64 3h1v1h-1ZM60 4h1v1h-1ZM64 4h1v1h-1ZM60 5h1v1h-1ZM64 5h1v1h-1ZM61 6h1v1h-1ZM62 6h1v1h-1ZM63 6h1v1h-1Z"/><text x="878" y="62" font-family="ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="23" font-weight="600" text-anchor="end" fill="#faf3df" >github.com/ismonov</text><path d="M894 62l19-19m-20 0h20v20" fill="none" stroke="#72ebbe" stroke-width="3"/>
+</svg>
