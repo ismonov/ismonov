@@ -5,7 +5,7 @@
 <p align="center"><strong>Los Angeles, US &nbsp; · &nbsp; Drizzle &nbsp; · &nbsp; 15°C / 59°F</strong> &nbsp; · &nbsp; <sub>Weather sampled Dec 31, 18:45 PST</sub></p>
 
 <details open>
-<summary><strong>About me</strong></summary>
+<summary><strong>ABOUT ME</strong></summary>
 
 <img align="right" width="116" alt="Muhammadiqbol Usmon" src="https://avatars.githubusercontent.com/u/95686408?v=4&amp;s=384">
 
@@ -17,26 +17,28 @@ I build AI systems and developer tools. My projects explore autonomous agents, c
 
 <br clear="right">
 
-| Commits | Pull requests | Stars | Public repos | Followers |
-| :---: | :---: | :---: | :---: | :---: |
-| **19** | **1** | **0** | **21** | **0** |
+<table>
+<thead><tr><th width="190" align="center">Commits</th><th width="190" align="center">Pull requests</th><th width="190" align="center">Stars received</th><th width="190" align="center">Public repos</th><th width="190" align="center">Followers</th></tr></thead>
+<tbody><tr><td align="center"><strong>19</strong></td><td align="center"><strong>1</strong></td><td align="center"><strong>0</strong></td><td align="center"><strong>21</strong></td><td align="center"><strong>0</strong></td></tr></tbody>
+</table>
 
 <sub>Commits and pull requests cover 365 days. Updated Dec 31, 18:52 PST.</sub>
 
 </details>
 
 <details open>
-<summary><strong>Projects</strong></summary>
+<summary><strong>PROJECTS</strong></summary>
+<br>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="475" valign="top">
 <a href="https://github.com/ismonov/ismonov"><img align="left" width="56" src="./studio/icons/terminal.svg" alt=""></a>
 <a href="https://github.com/ismonov/ismonov"><b>ismonov</b></a><br>
 My weather-aware GitHub studio.<br>
 <sub>Python · ★ 0</sub>
 </td>
-<td width="50%" valign="top">
+<td width="475" valign="top">
 <a href="https://github.com/ismonov/lam-research-report"><img align="left" width="56" src="./studio/icons/chip.svg" alt=""></a>
 <a href="https://github.com/ismonov/lam-research-report"><b>lam-research-report</b></a><br>
 A research report on Lam Research.<br>
@@ -44,13 +46,13 @@ A research report on Lam Research.<br>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="475" valign="top">
 <a href="https://github.com/ismonov/aws-learning"><img align="left" width="56" src="./studio/icons/cloud.svg" alt=""></a>
 <a href="https://github.com/ismonov/aws-learning"><b>aws-learning</b></a><br>
 AWS guides with progress tracking.<br>
 <sub>HTML · ★ 0</sub>
 </td>
-<td width="50%" valign="top">
+<td width="475" valign="top">
 <a href="https://github.com/ismonov/stock-reports"><img align="left" width="56" src="./studio/icons/graph.svg" alt=""></a>
 <a href="https://github.com/ismonov/stock-reports"><b>stock-reports</b></a><br>
 Company research, including IonQ.<br>
@@ -58,13 +60,13 @@ Company research, including IonQ.<br>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="475" valign="top">
 <a href="https://github.com/ismonov/2025-project-1-5"><img align="left" width="56" src="./studio/icons/folder.svg" alt=""></a>
 <a href="https://github.com/ismonov/2025-project-1-5"><b>2025-project-1-5</b></a><br>
 My portfolio and college projects.<br>
 <sub>HTML · ★ 0</sub>
 </td>
-<td width="50%" valign="top">
+<td width="475" valign="top">
 <a href="https://github.com/ismonov/2025-project-2-5"><img align="left" width="56" src="./studio/icons/tea.svg" alt=""></a>
 <a href="https://github.com/ismonov/2025-project-2-5"><b>2025-project-2-5</b></a><br>
 Lotus Blossom Tea House website.<br>
@@ -78,20 +80,25 @@ Lotus Blossom Tea House website.<br>
 </details>
 
 <details open>
-<summary><strong>Stack</strong></summary>
+<summary><strong>STACK</strong></summary>
+<br>
 
 Primary language by public, non-fork repository
 
-| Language | Share | Distribution |
-| :--- | ---: | :--- |
-| **HTML** | 81.0% | <code>▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱</code> |
-| **Python** | 9.5% | <code>▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱</code> |
-| **CSS** | 9.5% | <code>▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱</code> |
+<table>
+<thead><tr><th align="left" width="200">Language</th><th align="right" width="145">Share</th><th align="left" width="605">Distribution</th></tr></thead>
+<tbody>
+<tr><td><strong>HTML</strong></td><td align="right">81.0%</td><td><code>▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱</code></td></tr>
+<tr><td><strong>Python</strong></td><td align="right">9.5%</td><td><code>▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱</code></td></tr>
+<tr><td><strong>CSS</strong></td><td align="right">9.5%</td><td><code>▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱</code></td></tr>
+</tbody>
+</table>
 
 </details>
 
 <details open>
-<summary><strong>Activity</strong></summary>
+<summary><strong>ACTIVITY</strong></summary>
+<br>
 
 **25 contributions** over the last 365 days · through 2026-12-31
 
@@ -102,7 +109,8 @@ Primary language by public, non-fork repository
 </details>
 
 <details open>
-<summary><strong>Say hello</strong></summary>
+<summary><strong>SAY HELLO</strong></summary>
+<br>
 
 <a href="https://github.com/ismonov">GitHub · @ismonov</a>
 

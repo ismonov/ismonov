@@ -583,7 +583,8 @@ def markdown(cfg,s):
     link=f'https://github.com/{USER}'
     def section(key,body):
         opt=' open' if key in cfg['open'] else ''
-        return f'<details{opt}>\n<summary><strong>{e(cfg["sections"][key])}</strong></summary>\n\n{body}\n\n</details>'
+        gap='' if key=='about' else '<br>\n'
+        return f'<details{opt}>\n<summary><strong>{e(cfg["sections"][key].upper())}</strong></summary>\n{gap}\n{body}\n\n</details>'
     def when(timestamp):
         if not timestamp:return 'Unavailable'
         return datetime.fromtimestamp(timestamp,ZoneInfo(s['tz'])).strftime('%b %d, %H:%M %Z')
@@ -602,7 +603,10 @@ def markdown(cfg,s):
 <br clear="right">'''
     groups={}
     stats=s['stats']
-    numbers=('| Commits | Pull requests | Stars | Public repos | Followers |\n| :---: | :---: | :---: | :---: | :---: |\n| '+' | '.join('**'+stat(v)+'**' for v in stats.values())+' |')
+    labels={'commits':'Commits','prs':'Pull requests','stars':'Stars received','count':'Public repos','followers':'Followers'}
+    headers=''.join(f'<th width="190" align="center">{label}</th>' for label in labels.values())
+    values=''.join(f'<td align="center"><strong>{stat(stats[k])}</strong></td>' for k in labels)
+    numbers=f'<table>\n<thead><tr>{headers}</tr></thead>\n<tbody><tr>{values}</tr></tbody>\n</table>'
     stamp='<sub>Commits and pull requests cover 365 days. Updated '+e(when(s['updated']))+'.</sub>'
     groups['about']=section('about','\n\n'.join([about,numbers,stamp]))
     entries=['<table>']
@@ -610,7 +614,7 @@ def markdown(cfg,s):
         if i%2==0:entries.append('<tr>')
         url=link+'/'+p['repo']
         extra=' · '.join(filter(None,[e(p['lang']),'★ '+stat(p['stars'])]))
-        entries.append(f'''<td width="50%" valign="top">
+        entries.append(f'''<td width="475" valign="top">
 <a href="{url}"><img align="left" width="56" src="./studio/icons/{p['icon']}.svg" alt=""></a>
 <a href="{url}"><b>{e(p['title'])}</b></a><br>
 {e(p['description'])}<br>
@@ -622,10 +626,16 @@ def markdown(cfg,s):
     if cfg['stack']:
         stack=' · '.join(f'<code>{e(k)}</code>' for k in cfg['stack'])
     else:
-        stack='Primary language by public, non-fork repository\n\n| Language | Share | Distribution |\n| :--- | ---: | :--- |'
+        rows=['Primary language by public, non-fork repository','', '<table>',
+            '<thead><tr><th align="left" width="200">Language</th><th align="right" width="145">Share</th>'
+            '<th align="left" width="605">Distribution</th></tr></thead>','<tbody>']
         for k in s['stack']:
-            full=round(k['pct']/5)
-            stack+=f"\n| **{e(k['name'])}** | {k['pct']:.1f}% | <code>"+'▰'*full+'▱'*(20-full)+'</code> |'
+            full=round(k['pct']*0.4)
+            bar='▰'*full+'▱'*(40-full)
+            rows.append(f'<tr><td><strong>{e(k["name"])}</strong></td><td align="right">{k["pct"]:.1f}%</td>'
+                        f'<td><code>{bar}</code></td></tr>')
+        rows.extend(['</tbody>','</table>'])
+        stack='\n'.join(rows)
     groups['stack']=section('stack',stack)
     ac=s['activity']
     groups['activity']=section('activity',f'''**{stat(ac["total"])} contributions** over the last 365 days · through {ac["end"]}
