@@ -1,3 +1,72 @@
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ismonov"><img src="https://www.gitskins.com/api/section/hero?username=ismonov&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95686408%3Fu%3D4f78af5dbe34819d54c2f38d88fc2ae831f42a6c%26v%3D4" alt="ismonov hero visual" /></a>
+</p>
+
+<p align="center"><b>Muhammadiqbol Usmon</b> · Frontend or full-stack engineer<br/><sub>Building AI systems, developer tools, and software solutions. Exploring autonomous agents, cybersecurity, and intelligent automation.</sub></p>
+
+<p align="center"><a href="https://github.com/ismonov">GitHub</a></p>
+
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=ismonov&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95686408%3Fu%3D4f78af5dbe34819d54c2f38d88fc2ae831f42a6c%26v%3D4" alt="ismonov projects visual" />
+</p>
+
+- [ismonov](https://github.com/ismonov/ismonov) · ★ 0
+- [lam-research-report](https://github.com/ismonov/lam-research-report) · ★ 0
+- [aws-learning](https://github.com/ismonov/aws-learning) · ★ 0
+- [stock-reports](https://github.com/ismonov/stock-reports) · ★ 0 — Companies Reports
+- [2025-project-1-5](https://github.com/ismonov/2025-project-1-5) · ★ 0
+- [2025-project-2-5](https://github.com/ismonov/2025-project-2-5) · ★ 0
+
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=ismonov&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95686408%3Fu%3D4f78af5dbe34819d54c2f38d88fc2ae831f42a6c%26v%3D4" alt="ismonov stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>21</b> public repositories, <b>0</b> stars, <b>13</b> contributions in the last year, a longest streak of <b>2</b> days and <b>0</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=ismonov&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95686408%3Fu%3D4f78af5dbe34819d54c2f38d88fc2ae831f42a6c%26v%3D4" alt="ismonov stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ismonov&theme=neon" alt="ismonov contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=ismonov&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F95686408%3Fu%3D4f78af5dbe34819d54c2f38d88fc2ae831f42a6c%26v%3D4" alt="ismonov social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Muhammadiqbol Usmon · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ismonov">GitSkins</a></sub></p>
+
 Muhammad Iqbol Usmon
 
 I build AI-powered applications, developer tools, and intelligent automation systems. My work spans artificial intelligence, software engineering, cybersecurity, digital forensics, and cloud infrastructure.
