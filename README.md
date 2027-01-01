@@ -2,7 +2,7 @@
 
 <img src="./studio/room.svg" width="100%" alt="Animated studio with a tabby cat, local sky, clock and public commits">
 
-<p align="center"><strong>Los Angeles, US &nbsp; · &nbsp; Drizzle &nbsp; · &nbsp; 15°C / 59°F</strong> &nbsp; · &nbsp; <sub>Weather sampled Dec 31, 18:45 PST</sub></p>
+<p align="center"><strong>Los Angeles, US &nbsp; · &nbsp; Overcast &nbsp; · &nbsp; 16°C / 61°F</strong> &nbsp; · &nbsp; <sub>Weather sampled Jan 01, 02:45 PST</sub></p>
 
 <details open>
 <summary><strong>ABOUT ME</strong></summary>
@@ -19,10 +19,10 @@ I build AI systems and developer tools. My projects explore autonomous agents, c
 
 <table>
 <thead><tr><th width="190" align="center">Commits</th><th width="190" align="center">Pull requests</th><th width="190" align="center">Stars received</th><th width="190" align="center">Public repos</th><th width="190" align="center">Followers</th></tr></thead>
-<tbody><tr><td align="center"><strong>20</strong></td><td align="center"><strong>1</strong></td><td align="center"><strong>0</strong></td><td align="center"><strong>21</strong></td><td align="center"><strong>0</strong></td></tr></tbody>
+<tbody><tr><td align="center"><strong>6</strong></td><td align="center"><strong>1</strong></td><td align="center"><strong>0</strong></td><td align="center"><strong>21</strong></td><td align="center"><strong>0</strong></td></tr></tbody>
 </table>
 
-<sub>Commits and pull requests cover 365 days. Updated Dec 31, 18:55 PST.</sub>
+<sub>Commits and pull requests cover 365 days. Updated Jan 01, 02:54 PST.</sub>
 
 </details>
 
@@ -100,11 +100,11 @@ Primary language by public, non-fork repository
 <summary><strong>ACTIVITY</strong></summary>
 <br>
 
-**26 contributions** over the last 365 days · through 2026-12-31
+**26 contributions** over the last 365 days · through 2027-01-01
 
 [![Contribution calendar](./studio/calendar.svg)](https://github.com/ismonov?tab=overview)
 
-**Current streak** 3 days &nbsp; · &nbsp; **Best streak** 3 days
+**Current streak** 0 days &nbsp; · &nbsp; **Best streak** 3 days
 
 </details>
 
