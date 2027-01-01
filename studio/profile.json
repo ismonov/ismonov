@@ -1,0 +1,67 @@
+{
+  "name": "Muhammadiqbol Usmon",
+  "role": "Full-stack developer",
+  "focus": "AI systems & automation",
+  "about": "I build AI systems and developer tools. My projects explore autonomous agents, cybersecurity and intelligent automation.",
+  "city": "",
+  "accent": "#72ebbe",
+  "open": [
+    "about",
+    "projects",
+    "stack",
+    "activity",
+    "contact"
+  ],
+  "sections": {
+    "about": "About me",
+    "projects": "Projects",
+    "stack": "Stack",
+    "activity": "Activity",
+    "contact": "Say hello"
+  },
+  "projects": [
+    {
+      "repo": "ismonov",
+      "title": "ismonov",
+      "description": "My weather-aware GitHub studio.",
+      "icon": "terminal"
+    },
+    {
+      "repo": "lam-research-report",
+      "title": "lam-research-report",
+      "description": "A research report on Lam Research.",
+      "icon": "chip"
+    },
+    {
+      "repo": "aws-learning",
+      "title": "aws-learning",
+      "description": "AWS guides with progress tracking.",
+      "icon": "cloud"
+    },
+    {
+      "repo": "stock-reports",
+      "title": "stock-reports",
+      "description": "Company research, including IonQ.",
+      "icon": "graph"
+    },
+    {
+      "repo": "2025-project-1-5",
+      "title": "2025-project-1-5",
+      "description": "My portfolio and college projects.",
+      "icon": "folder"
+    },
+    {
+      "repo": "2025-project-2-5",
+      "title": "2025-project-2-5",
+      "description": "Lotus Blossom Tea House website.",
+      "icon": "tea"
+    }
+  ],
+  "stack": [],
+  "contacts": [
+    {
+      "label": "GitHub · @ismonov",
+      "url": "https://github.com/ismonov"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+name: Refresh pixel studio
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,37 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/pixel-studio.yml'
+      - 'studio/render.py'
+      - 'studio/profile.json'
+      - 'studio/icons/*.svg'
+permissions:
+  contents: write
+concurrency:
+  group: ismonov-profile-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'ismonov/ismonov' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - name: Refresh profile using public data
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          STUDIO_CITY: ${{ vars.STUDIO_CITY }}
+        run: python3 studio/render.py
+      - name: Publish refreshed profile
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add -- README.md studio/room.svg studio/calendar.svg studio/state.json
+          git diff --cached --check
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(profile): refresh public data and studio'
+          git push origin HEAD:refs/heads/main

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Studio · Muhammadiqbol Usmon</title>
+<style>
+:root{color-scheme:dark;--bg:#10181f;--panel:#17232d;--line:#2c3e48;--text:#faf3df;--soft:#b1c5cc;--mint:#72ebbe;--orange:#ffbe79;--mono:ui-monospace,"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#213747,#0a1119 70%);color:var(--text);font:18px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;padding:24px}
+main{max-width:960px;margin:auto;background:var(--bg);box-shadow:0 18px 80px #0006;border-radius:18px;overflow:hidden}
+#room{line-height:0;aspect-ratio:960/460}#room svg{width:100%;height:auto}
+#skyText{background:#1b2b34;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px 3.4%;font-size:18px;flex-wrap:wrap}
+#city{display:flex;align-items:center;gap:10px}#city:before{content:"";height:10px;width:10px;background:var(--mint);box-shadow:0 0 12px #72ebbe44;transform:rotate(45deg)}#time{color:var(--orange);font:600 18px var(--mono);font-variant-numeric:tabular-nums}
+#sections{padding:10px 3.4% 0}details{border-bottom:1px solid var(--line);padding:0 0 1px}
+summary{cursor:pointer;display:flex;align-items:center;gap:15px;list-style:none;padding:21px 0;color:var(--mint);font:650 21px var(--mono);text-transform:uppercase;letter-spacing:1px}
+summary::-webkit-details-marker{display:none}summary:before{content:"";width:10px;height:10px;border-top:3px solid currentColor;border-right:3px solid currentColor;transform:rotate(45deg);transition:transform .16s;margin-left:3px}details[open]>summary:before{transform:rotate(135deg) translate(-2px,2px)}
+summary:after{content:"";flex:1;border-top:2px dashed var(--line)}
+summary:hover{color:#adffd8}a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}
+.section{padding:0 0 26px}
+.bio{display:grid;grid-template-columns:1fr 148px;gap:26px;align-items:center}
+h1{font-size:clamp(28px,4.4vw,45px);letter-spacing:-1.6px;line-height:1.1;margin:0 0 12px}.role{font-size:21px;font-weight:600;color:var(--mint)}
+p{margin:.7em 0 0;color:#d5e2e4;max-width:63ch}
+#portrait{width:100%;border-radius:15px;outline:1px solid #415863;outline-offset:5px}
+.numbers{display:grid;grid-template-columns:repeat(5,1fr);padding:22px 0;background:var(--panel);border-radius:12px;margin-top:22px;text-align:center}
+.numbers div+div{border-left:1px solid var(--line)}.numbers strong{display:block;font:700 33px var(--mono);font-variant-numeric:tabular-nums}
+.numbers small,.caps{color:var(--soft);font:600 14px var(--mono);letter-spacing:.4px;text-transform:uppercase}
+.status{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:13px;color:var(--soft);font-size:13px}
+button{font:600 13px var(--mono);color:var(--mint);background:transparent;cursor:pointer;border:1px solid #38554f;border-radius:7px;padding:7px 13px}button:hover{background:var(--panel)}button:disabled{color:var(--soft)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.project{display:flex;position:relative;gap:17px;align-items:center;padding:20px 16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;min-width:0}
+.project:hover{border-color:var(--mint)}.project img{flex:none;width:72px;height:72px}
+.project h3{font:700 19px var(--mono);letter-spacing:-.4px;margin:0;overflow-wrap:anywhere}.project a{color:var(--text)}
+.project a:after{font-family:Arial,sans-serif;content:" ↗︎";color:var(--mint)}.project p{font-size:16px;margin:6px 0 13px;color:#c2d0d5}
+.meta{font:14px var(--mono);color:var(--soft)}.meta span{color:var(--orange);margin-left:1.2em}
+.stackrow{display:grid;grid-template-columns:25% 1fr 86px;gap:18px;align-items:center;margin:17px 0 0;font-size:19px}
+.track{background:#253540;height:13px;border-radius:8px;overflow:hidden}.track i{display:block;height:100%;border-radius:8px}.stackrow span{font:600 18px var(--mono);text-align:right}
+.info{background:var(--panel);border-radius:15px;padding:22px}h2{margin:0;font-size:25px}
+#grid{display:grid;grid-template-rows:repeat(7,1fr);grid-template-columns:repeat(53,1fr);grid-auto-flow:column;gap:3px;margin:20px 0}
+#grid i{aspect-ratio:1;border-radius:2px}.streak{display:flex;border-top:1px solid var(--line);padding-top:18px;gap:45px}
+.streak strong{display:block;color:var(--mint);font-size:24px}.links{display:flex;flex-wrap:wrap;gap:16px;font:600 18px var(--mono)}
+footer{font-size:13px;color:var(--soft);padding:22px 3.4% 27px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:770px){body{padding:8px}.grid{grid-template-columns:1fr}.bio{grid-template-columns:1fr 90px;gap:16px}.bio p{grid-column:1/-1}.role{font-size:17px}.numbers{padding:15px 3px}.numbers strong{font-size:24px}.numbers small{font-size:10px;line-height:1.15;display:block}.numbers div{padding:0 2px}.project img{width:58px;height:58px}#grid{gap:1.5px}.project h3{font-size:17px}.stackrow{grid-template-columns:28% 1fr 62px;gap:12px;font-size:16px}.stackrow span{font-size:15px}#skyText,#time{font-size:15px}.info{padding:15px}.streak{gap:25px}.streak strong{font-size:21px}summary{font-size:18px}h2{font-size:21px}.caps{font-size:12px}p{font-size:16px}}
+@media(max-width:480px){#skyText{gap:8px}#skyText #conditions{order:3;flex-basis:100%}.bio{grid-template-columns:1fr 70px}.bio h1{font-size:26px}#sections{padding:6px 15px}.project{padding:16px 10px;gap:12px}.project img{width:47px;height:47px}.numbers small{font-size:9px;letter-spacing:0}.numbers strong{font-size:19px}.status{font-size:12px}.role{font-size:15px}}
+</style>
+</head>
+<body><main>
+<div id="room" aria-label="Animated studio"></div>
+<div id="skyText"><b id="city"></b><span id="conditions"></span><time id="time"></time></div>
+<div id="sections"></div>
+<footer><span id="weatherStatus"></span><span><a href="https://open-meteo.com/">Open-Meteo</a> · <a href="https://www.geonames.org/">GeoNames</a> · <a href="https://github.com/ismonov/ismonov">Source</a></span></footer>
+</main>
+<script>
+const bundled=null;
+const $=id=>document.getElementById(id), node=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n};
+const link=(url,label)=>{const a=node('a','',label);if(/^(https:\/\/|mailto:)/i.test(url))a.href=url;return a};
+const api='https://api.github.com', colors=['#253c47','#206653','#2ba77e','#61d99d','#bafaac'];
+let cfg,s,user,zone,fields={},nextRefresh=0,nextWeather=0,busy=false,weatherBusy=false;
+async function fetchData(url,asText=false){
+ const res=await fetch(url,{credentials:'omit',signal:AbortSignal.timeout(14000)});
+ if(!res.ok)throw new Error('HTTP '+res.status);
+ return asText?res.text():res.json();
+}
+function clockStr(t){return new Intl.DateTimeFormat('en-GB',{timeZone:zone,hourCycle:'h23',hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(t)}
+function stamp(t){return t?new Intl.DateTimeFormat('en-US',{timeZone:zone,month:'short',day:'numeric',hour:'2-digit',minute:'2-digit',timeZoneName:'short'}).format(t*1000):'unavailable'}
+function syncTime(){
+ const now=new Date(),local=clockStr(now),[h,m,sec]=local.split(':').map(Number);
+ $('time').textContent=local+' '+new Intl.DateTimeFormat('en-US',{timeZone:zone,timeZoneName:'short'}).formatToParts(now).find(it=>it.type==='timeZoneName').value;
+ if($('display-time'))$('display-time').textContent=local.slice(0,5);
+ for(const [id,rot] of [[60,6*sec],[3600,6*m+sec/10],[43200,30*(h%12)+m/2+sec/120]]){
+   const hand=$('clock-'+id); if(hand){hand.firstElementChild.style.animation='none';hand.setAttribute('transform','rotate('+rot+' 438 31)')}
+ }
+}
+function amount(v){return v==null?'—':v.toLocaleString('en-US')}
+function section(key){
+ const root=node('details');root.open=cfg.open.includes(key);
+ const body=node('div','section');root.append(node('summary','',cfg.sections[key]),body);$('sections').append(root);return body
+}
+function about(b){
+ const bio=node('div','bio'),l=node('div'),photo=node('img');
+ photo.id='portrait';photo.src=bundled?.portrait||'https://avatars.githubusercontent.com/u/95686408?v=4&s=384';photo.alt=cfg.name;
+ l.append(node('h1','',cfg.name),node('div','role',cfg.role+' / '+cfg.focus),node('p','',cfg.about));
+ bio.append(l,photo);b.append(bio);
+ const numbers=node('div','numbers');
+ for(const [key,label] of Object.entries({commits:'Commits',prs:'Pull requests',stars:'Stars',count:'Repos',followers:'Followers'})){
+    const cell=node('div');fields[key]=node('strong','',amount(s.stats[key]));cell.append(fields[key],node('small','',label));numbers.append(cell)
+ }
+ const status=node('div','status'),message=node('span','', 'Saved stats · '+stamp(s.updated)),btn=node('button','','Refresh');
+ btn.id='refresh';btn.onclick=()=>{refreshStats();refreshWeather()};message.id='status';message.setAttribute('aria-live','polite');
+ status.append(message,btn);b.append(numbers,status);
+}
+function projects(b){
+ b.classList.add('grid');
+ for(const p of cfg.projects){
+    const item=node('div','project'),icon=node('img'),info=node('div'),h=node('h3'),meta=node('div','meta');
+    icon.alt='';icon.src=bundled?.icons[p.icon]||'studio/icons/'+encodeURIComponent(p.icon)+'.svg';
+    const repo=s.projects.find(q=>q.repo===p.repo)||{};
+    h.append(link('https://github.com/'+user+'/'+encodeURIComponent(p.repo),p.title||p.repo));
+    info.append(h,node('p','',p.description||repo.description||''),meta);item.append(icon,info);b.append(item);
+    meta.dataset.repo=p.repo;updateMeta(meta,repo.lang,repo.stars)
+ }
+}
+function updateMeta(el,lang,stars){el.replaceChildren(document.createTextNode(lang||''),node('span','','★ '+amount(stars)))}
+function stack(b){
+ if(cfg.stack.length){b.textContent=cfg.stack.join('  ·  ');return}
+ b.append(node('div','caps','Primary language by repository'));
+ for(const entry of s.stack){
+    const row=node('div','stackrow'),track=node('div','track'),bar=node('i'),num=node('span','',entry.pct.toFixed(1)+'%');
+    bar.style.width=entry.pct+'%';bar.style.background=num.style.color=entry.color;track.append(bar);
+    row.append(node('b','',entry.name),track,num);b.append(row)
+ }
+}
+function activity(b){
+ const a=s.activity,card=node('div','info'),grid=node('div'),streak=node('div','streak');grid.id='grid';
+ card.append(node('h2','',amount(a.total)+' contributions'),node('div','caps','365 days through '+a.end));
+ const date=new Date(a.end+'T00:00:00Z');date.setUTCDate(date.getUTCDate()-364);
+ for(let i=0;i<date.getUTCDay();i++)grid.append(node('i'));
+ for(const value of a.days){
+    const cell=node('i');cell.title=date.toISOString().slice(0,10)+' · '+value;cell.style.background=colors[value===0?0:value===1?1:value<=3?2:value<=6?3:4];
+    grid.append(cell);date.setUTCDate(date.getUTCDate()+1)
+ }
+ for(const [label,v] of [['Current streak',a.current],['Best streak',a.best]]){
+    const n=node('div');n.append(node('span','caps',label),node('strong','',amount(v)+(v===1?' day':' days')));streak.append(n)
+ }
+ card.append(grid,streak);b.append(card)
+}
+function contact(b){b.classList.add('links');for(const c of cfg.contacts)b.append(link(c.url,c.label+' ↗︎'))}
+function dateSince(){
+ const parts=new Intl.DateTimeFormat('en-US',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+ const p=Object.fromEntries(parts.map(it=>[it.type,it.value]));
+ return new Date(Date.UTC(+p.year,+p.month-1,+p.day)-364*86400000).toISOString().slice(0,10)
+}
+async function refreshStats(){
+ if(busy)return;busy=true;$('refresh').disabled=true;
+ nextRefresh=Date.now()+300000;
+ const since=dateSince(),base=api+'/users/'+user;
+ const search=(type,q)=>fetchData(api+'/search/'+type+'?'+new URLSearchParams({q,per_page:'1'}));
+ try{
+    const [u,rs,commits,pulls]=await Promise.all([fetchData(base),fetchData(base+'/repos?per_page=100&type=owner'),search('commits','author:'+user+' author-date:>='+since+' is:public'),search('issues','author:'+user+' type:pr is:public created:>='+since)]);
+    if(commits.incomplete_results||pulls.incomplete_results)throw new Error('Search incomplete');
+    for(let page=2;rs.length<u.public_repos && page<=10;page++){
+       const rows=await fetchData(base+'/repos?per_page=100&type=owner&page='+page);rs.push(...rows);if(rows.length<100)break;
+    }
+    if(rs.length<u.public_repos)throw new Error('Repository list incomplete');
+    s.stats={count:u.public_repos,followers:u.followers,stars:rs.reduce((n,o)=>n+o.stargazers_count,0),commits:commits.total_count,prs:pulls.total_count};
+    for(const k of Object.keys(fields))fields[k].textContent=amount(s.stats[k]);
+    for(const cell of document.querySelectorAll('[data-repo]')){
+       const r=rs.find(repo=>repo.name===cell.dataset.repo);if(r)updateMeta(cell,r.language,r.stargazers_count)
+    }
+    s.updated=Date.now()/1000;
+    $('status').textContent='Commits & PRs · 365 days  /  Checked '+stamp(s.updated);
+ }catch(err){$('status').textContent='Refresh unavailable · Showing stats from '+stamp(s.updated)}
+ finally{busy=false;$('refresh').disabled=false}
+}
+function weatherKind(k){
+ if(k===0||k===1)return 'Clear';if(k===2)return 'Partly cloudy';if(k===3)return 'Overcast';if(k===45||k===48)return 'Fog';
+ if(k>=51&&k<=57)return 'Drizzle';if((k>=61&&k<=67)||(k>=80&&k<=82))return 'Rain';
+ if((k>=71&&k<=77)||k===85||k===86)return 'Snow';if(k>=95)return 'Thunderstorm';return 'Unknown'
+}
+function weatherText(){
+ $('city').textContent=s.city;
+ $('conditions').textContent=s.wx+(s.temp==null?'':'  /  '+Math.round(s.temp)+'°C · '+Math.round(s.temp*1.8+32)+'°F');
+ $('weatherStatus').textContent='Weather sampled '+stamp(s.sample)
+}
+function skyNow(){
+ const t=Date.now()/1000;
+ if(!s.sunrise||!s.sunset)return;
+ // If offline, use the most recent sunrise and sunset as a local approximation.
+ const days=Math.floor((t-(s.sunrise+s.sunset)/2+43200)/86400);
+ const rise=s.sunrise+days*86400,set=s.sunset+days*86400;
+ const phase=Math.abs(t-rise)<2400?'Dawn':Math.abs(t-set)<2400?'Sunset':t>rise&&t<set?'Day':'Night';
+ const sunStep=Math.floor(t/900);
+ if(phase===s.renderedPhase&&s.renderedWx===s.wx&&(phase==='Night'||s.sunStep===sunStep))return;
+ s.sunStep=sunStep;
+ s.renderedPhase=phase;s.renderedWx=s.wx;
+ const night=phase==='Night',wet=['Rain','Drizzle','Thunderstorm'].includes(s.wx),snow=s.wx==='Snow';
+ const lamp=phase!=='Day'||wet||snow||['Fog','Overcast'].includes(s.wx);
+ const colors={Day:['#4597ce','#80d1e4','#f9e8bd','#526a77'],Dawn:['#4c5091','#e8979e','#ffdc9d','#423750'],Sunset:['#493575','#e47073','#ffd489','#483147'],Night:['#12193b','#33487e','#c27f8d','#24283d']}[phase];
+ if(phase==='Day'&&lamp)colors.splice(0,3,'#394961','#6786a1','#b9c8ce');
+ const paint=(id,cs)=>[...$(id).children].forEach((n,i)=>n.setAttribute('stop-color',cs[i]));
+ paint('sky',colors);paint('walls',[colors[3],colors[3],'#26283c']);
+ $('cat-night').setAttribute('opacity',night?'1':'0');$('cat-day').setAttribute('opacity',night?'0':'1');
+ $('lamp-shade').setAttribute('fill',lamp?'#ffca7b':'#c79263');$('light-pool').setAttribute('opacity',lamp?'1':'0');$('sun-patch').setAttribute('opacity',lamp?'0':'.13');
+ const sky=$('sky-effects'),fx=$('weather-effects');sky.replaceChildren();fx.replaceChildren();
+ function mark(g,tag,attrs){const el=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);g.append(el);return el}
+ if(night&&['Clear','Partly cloudy'].includes(s.wx))for(let i=0;i<40;i++)mark(sky,'rect',{x:i*23%195,y:i*47%68,width:1,height:1,fill:'#fff5d7',style:'animation:glint '+(i%4+2)+'s infinite'});
+ if(['Clear','Partly cloudy'].includes(s.wx)){
+   const pct=Math.min(1,Math.max(0,(t-rise)/(set-rise)));
+   mark(sky,'circle',{cx:night?122:20+150*pct,cy:night?25:60-38*Math.sin(Math.PI*pct),r:11,fill:'#ffecae'});
+   if(night)mark(sky,'circle',{cx:128,cy:21,r:10,fill:colors[0]})
+ }
+ if(s.wx!=='Clear')for(let i=0;i<5;i++)mark(sky,'path',{d:'M'+(i*44-28)+' '+(i*17%44+9)+'h13v-5h22v5h13v4h14v4h-62Z',fill:colors[2],opacity:.5,style:'--x:15px;--y:0;animation:slide 17s infinite alternate'});
+ if(wet||snow)for(let i=0;i<66;i++)mark(fx,'rect',{x:(i*23)%216,y:-10,width:snow?2:1,height:snow?2:8,fill:snow?'#ffffff':'#afd5ed',opacity:.7,style:'--x:-20px;--y:160px;animation:slide '+(snow?7+i%4:1+i%6/10)+'s linear -'+i*.37+'s infinite'});
+ if(s.wx==='Fog')for(let i=0;i<5;i++)mark(fx,'rect',{x:0,y:53+i*16,width:200,height:13,fill:'#c6d8dc',opacity:.4});
+ if(s.wx==='Thunderstorm')mark(fx,'path',{d:'M120 7h10l-11 21h12L99 62l11-26H99Z',fill:'#fff6d2',style:'animation:distant 12s infinite'});
+}
+async function refreshWeather(){
+ if(weatherBusy||s.lat==null||s.lon==null)return;
+ weatherBusy=true;nextWeather=Date.now()+900000;
+ try{
+   const params=new URLSearchParams({latitude:s.lat,longitude:s.lon,current:'temperature_2m,weather_code,is_day',daily:'sunrise,sunset',timezone:'auto',forecast_days:'1',timeformat:'unixtime'});
+   const w=await fetchData('https://api.open-meteo.com/v1/forecast?'+params);
+   s.wx=weatherKind(w.current.weather_code);s.temp=w.current.temperature_2m;s.sample=w.current.time;s.sunrise=w.daily.sunrise[0];s.sunset=w.daily.sunset[0];weatherText();skyNow()
+ }catch(err){$('weatherStatus').textContent='Saved weather · '+stamp(s.sample)}
+ finally{weatherBusy=false}
+}
+async function boot(){
+ const input=bundled||await Promise.all([fetchData('studio/profile.json'),fetchData('studio/state.json'),fetchData('studio/room.svg',true)]).then(([cfg,state,room])=>({cfg,state,room}));
+ cfg=input.cfg;s=input.state;s.renderedWx=s.wx;s.renderedPhase=s.phase;s.sunStep=Math.floor(s.updated/900);zone=s.tz;user=s.user;
+ document.documentElement.style.setProperty('--mint',cfg.accent);
+ document.title=cfg.name+' · Pixel Studio';
+ const svg=new DOMParser().parseFromString(input.room,'image/svg+xml').documentElement;
+ if(svg.localName!=='svg'||svg.querySelector('script,foreignObject'))throw Error('SVG unavailable');
+ $('room').append(document.importNode(svg,true));
+ $('clock-digits')?.remove();
+ for(const key of Object.keys(cfg.sections))({about,projects,stack,activity,contact})[key](section(key));
+ weatherText();syncTime();skyNow();refreshStats();refreshWeather();
+ setInterval(syncTime,1000);
+ const due=()=>{if(document.hidden)return;if(Date.now()>=nextRefresh)refreshStats();if(Date.now()>=nextWeather)refreshWeather();skyNow()};
+ setInterval(due,30000);document.addEventListener('visibilitychange',()=>{syncTime();due()})
+}
+boot().catch(()=>{$('status')?$('status').textContent='Offline profile loaded':$('city').textContent='Open the bundled HTML, or serve the project using a local web server.'})
+</script>
+</body>
+</html>
