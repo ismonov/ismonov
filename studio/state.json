@@ -2,15 +2,15 @@
   "user": "ismonov",
   "city": "Los Angeles, US",
   "tz": "America/Los_Angeles",
-  "wx": "Overcast",
-  "phase": "Night",
-  "temp": 10.9,
-  "sample": 1798873200,
-  "updated": 1798873403,
+  "wx": "Partly cloudy",
+  "phase": "Dawn",
+  "temp": 9.3,
+  "sample": 1798899300,
+  "updated": 1798899822,
   "lat": 34.05223,
   "lon": -118.24368,
-  "sunrise": 1798815507,
-  "sunset": 1798851273,
+  "sunrise": 1798901917,
+  "sunset": 1798937719,
   "stats": {
     "commits": 6,
     "prs": 1,
@@ -89,9 +89,8 @@
     "total": 26,
     "current": 0,
     "best": 3,
-    "end": "2027-01-01",
+    "end": "2027-01-02",
     "days": [
-      0,
       0,
       0,
       0,
@@ -455,6 +454,7 @@
       2,
       1,
       13,
+      0,
       0
     ]
   }
