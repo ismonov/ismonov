@@ -2,7 +2,7 @@
 
 <img src="./studio/room.svg" width="100%" alt="Animated studio with a tabby cat, local sky, clock and public commits">
 
-<p align="center"><strong>Los Angeles, US &nbsp; · &nbsp; Rain &nbsp; · &nbsp; 15°C / 60°F</strong> &nbsp; · &nbsp; <sub>Weather sampled Jan 01, 10:45 PST</sub></p>
+<p align="center"><strong>Los Angeles, US &nbsp; · &nbsp; Rain &nbsp; · &nbsp; 13°C / 55°F</strong> &nbsp; · &nbsp; <sub>Weather sampled Jan 01, 16:30 PST</sub></p>
 
 <details open>
 <summary><strong>ABOUT ME</strong></summary>
@@ -22,7 +22,7 @@ I build AI systems and developer tools. My projects explore autonomous agents, c
 <tbody><tr><td align="center"><strong>6</strong></td><td align="center"><strong>1</strong></td><td align="center"><strong>0</strong></td><td align="center"><strong>21</strong></td><td align="center"><strong>0</strong></td></tr></tbody>
 </table>
 
-<sub>Commits and pull requests cover 365 days. Updated Jan 01, 10:48 PST.</sub>
+<sub>Commits and pull requests cover 365 days. Updated Jan 01, 16:36 PST.</sub>
 
 </details>
 
